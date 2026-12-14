@@ -26,24 +26,6 @@ Built to work offline-first with swappable STT / LLM / TTS providers, modular sy
 
 ---
 
-### [🧠 AI Twin](https://github.com/Kapil564/Ai_twin)
-**Personal AI twin trained on your data and writing style.**
-
-Uses RAG + LLM prompting to answer in a persona that mimics the user — exploring memory, embeddings, and structured AI responses.
-
-`Python` `LLMs` `RAG` `Embeddings`
-
----
-
-### [🎨 QuickDraw.io](https://github.com/Kapil564/QuickDraw.io)
-**Multiplayer drawing + guessing game in real time.**
-
-A TypeScript-based party game with websocket rooms, canvas drawing, and live scoring.
-
-`TypeScript` `React` `WebSockets` `Canvas API`
-
----
-
 ### [🛑 Get Back To Work](https://github.com/Kapil564/get-back-to-work-extension)
 **Manifest V3 browser extension that blocks YouTube/Instagram binge sessions.**
 
@@ -77,16 +59,6 @@ Content scripts + background service worker + smart redirect logic to keep you f
   <img src="https://github-readme-stats.shion.dev/api?username=kapil564&theme=dark&hide_border=false&include_all_commits=true&count_private=false&show_icons=true" height="170" alt="GitHub stats" />
   <img src="https://streak-stats.demolab.com/?user=kapil564&theme=dark&hide_border=false" height="170" alt="GitHub streak" />
 </p>
-
----
-
-## 🎮 Contribution Graph
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kapil564/kapil564/pacman-output/galaga-contribution-graph-dark.svg?game=galaga">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kapil564/kapil564/pacman-output/galaga-contribution-graph.svg?game=galaga">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/kapil564/kapil564/pacman-output/galaga-contribution-graph.svg?game=galaga">
-</picture>
 
 ---
 
